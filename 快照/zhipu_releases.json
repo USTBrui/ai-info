@@ -1,7 +1,7 @@
 {
  "source_id": "zhipu_releases",
- "updated_at": "2026-12-07T14:16:19.135204+08:00",
- "count": 28,
+ "updated_at": "2026-12-08T09:16:35.693685+08:00",
+ "count": 29,
  "items": [
   {
    "key": "7c2ca0355dbf",
@@ -10,9 +10,15 @@
    "summary": "2026-12-02 GLM-5.4 模型 API 上线 💬 GLM-5.4 支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入 原生支持图像、视频、文件多模态输入，1M 上下文，最大输出 128K 标准API 端点默认开启保留式思考（ thinking.clear_thinking 默认 false ），其余协议与 GLM-5.3 保持一致"
   },
   {
+   "key": "99a78abf5866",
+   "title": "2026-11-23 Managed Agents 运行中引导 通过 Session Events 追加要求，符合条件的消息可在下一次模型请求前进入当前轮。通过 成员消息 追踪协作进度。",
+   "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23",
+   "summary": "2026-11-23 Managed Agents 运行中引导 通过 Session Events 追加要求，符合条件的消息可在下一次模型请求前进入当前轮。通过 成员消息 追踪协作进度。"
+  },
+  {
    "key": "15d144a359bc",
    "title": "2026-11-23 GLM-5.4 新一代旗舰模型上线 💬 GLM-5.4 以 Scaling Loop 突破智能上限：采用 Loop Transformer 架构，通过循环复用网络层实现更深度推理，智能水平比肩 2–3T 级模型。 原生视觉编程，解锁“泛 Coding”创作：具备原生视觉编程能力，融合代码与视觉理解能力，支持视频创作、游戏开发、3D 建模与机械设计。 自主完成复杂任务：多阶段拆…",
-   "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23",
+   "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23-2",
    "summary": "2026-11-23 GLM-5.4 新一代旗舰模型上线 💬 GLM-5.4 以 Scaling Loop 突破智能上限：采用 Loop Transformer 架构，通过循环复用网络层实现更深度推理，智能水平比肩 2–3T 级模型。 原生视觉编程，解锁“泛 Coding”创作：具备原生视觉编程能力，融合代码与视觉理解能力，支持视频创作、游戏开发、3D 建模与机械设计。 自主完成复杂任务：多阶段拆解与自我验证能力全面增强，可自主调用工具、多轮迭代，高效交付长链路复杂任务。"
   },
   {
