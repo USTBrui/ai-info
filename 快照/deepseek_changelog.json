@@ -1,8 +1,14 @@
 {
  "source_id": "deepseek_changelog",
- "updated_at": "2026-12-14T11:15:31.474562+08:00",
- "count": 19,
+ "updated_at": "2026-12-15T08:32:59.973591+08:00",
+ "count": 20,
  "items": [
+  {
+   "key": "e6262ba4d0ec",
+   "title": "DeepSeek-V4.1-Flash-1214 æ´æ° â",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1214-æ´æ°",
+   "summary": "DeepSeek-V4.1-Flash-1214 æ´æ° â"
+  },
   {
    "key": "3c6d5d24a153",
    "title": "åå¸å ¨å®¶æ¡¶åºç¨ API â",
